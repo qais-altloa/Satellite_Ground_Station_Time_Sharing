@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="TFuONHOc2b_L1ong7W7s" name="Page-5">
+    <mxGraphModel dx="2350" dy="1371" grid="1" gridSize="11" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TQkn14GG1HKvtsPS73QC-16" edge="1" parent="1" source="TQkn14GG1HKvtsPS73QC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TQkn14GG1HKvtsPS73QC-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-25" connectable="0" parent="TQkn14GG1HKvtsPS73QC-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;1.1: submitTe&lt;font style=&quot;font-size: 19px;&quot;&gt;lem&lt;/font&gt;etry(c, s, files)&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1585" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-1" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font style=&quot;font-size: 27px;&quot;&gt;Station API&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="187" x="-440" y="319" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-2" parent="1" style="whiteSpace=wrap;html=1;align=center;fontSize=20;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Telemetry View&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="187" x="594" y="319" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-17" edge="1" parent="1" source="TQkn14GG1HKvtsPS73QC-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;endArrow=none;endFill=0;" target="TQkn14GG1HKvtsPS73QC-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-26" connectable="0" parent="TQkn14GG1HKvtsPS73QC-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;2.1: requestTelemetry(s)&lt;br&gt;3.1: downloadTelemetry(c)&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1026" y="-8" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-20" edge="1" parent="1" source="TQkn14GG1HKvtsPS73QC-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TQkn14GG1HKvtsPS73QC-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-27" connectable="0" parent="TQkn14GG1HKvtsPS73QC-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;fontStyle=1" value="&lt;div&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;1.3: accepts(s)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0002" y="8" as="geometry">
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-21" edge="1" parent="1" source="TQkn14GG1HKvtsPS73QC-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=14;fontStyle=1" target="TQkn14GG1HKvtsPS73QC-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-28" connectable="0" parent="TQkn14GG1HKvtsPS73QC-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=14;fontStyle=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;1.2: findContact(c)&lt;br/&gt;[valid] 1.4: store(files)&lt;br/&gt;2.2: findSatellite(s)&lt;br/&gt;[owner] 2.4: list(s)&lt;br/&gt;3.2: findContact(c)&lt;br/&gt;[owner] 3.4: fetch(c)&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2308" y="5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-22" edge="1" parent="1" source="TQkn14GG1HKvtsPS73QC-3" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=17;fontStyle=1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="704" y="638" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-29" connectable="0" parent="TQkn14GG1HKvtsPS73QC-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=17;fontStyle=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;2.3: ownedBy(u)&lt;br/&gt;3.3: ownedBy(u)&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0087" y="8" as="geometry">
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-3" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;Telemetry Controller&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="203" x="127" y="319" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-5" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Satellite&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="187" x="605" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-6" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font style=&quot;font-size: 23px;&quot;&gt;Telemetry DA&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="187" x="127" y="671" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-18" edge="1" parent="1" source="TQkn14GG1HKvtsPS73QC-8" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TQkn14GG1HKvtsPS73QC-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-24" connectable="0" parent="TQkn14GG1HKvtsPS73QC-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;2: browse(s)&lt;br&gt;3: download(c)&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1936" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-8" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;Mission Operator&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="187" x="583" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-9" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;Contact&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="187" x="-253" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-10" parent="1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Ground Station&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="187" x="-407" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-15" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.615;entryY=0.092;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TQkn14GG1HKvtsPS73QC-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-324.5" y="136.99999999999977" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TQkn14GG1HKvtsPS73QC-23" connectable="0" parent="TQkn14GG1HKvtsPS73QC-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;1: upload(c, s, files)&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0876" y="1" as="geometry">
+            <mxPoint x="-1" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
